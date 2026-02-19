@@ -1,9 +1,9 @@
 [
     {
-        "duration": 4.0068359375,
+        "duration": 392.9248046875,
         "name": "sdk:sendFunnelTestCompleted",
-        "startTime": 1771490920392.0254,
-        "worker": "27956-23296",
+        "startTime": 1771521310903.8943,
+        "worker": "29768-22764",
         "status": true,
         "failure": null,
         "details": null,
@@ -15,10 +15,10 @@
         "cli": false
     },
     {
-        "duration": 7.005126953125,
+        "duration": 397.5927734375,
         "name": "sdk:exit-handler",
-        "startTime": 1771490920390.0325,
-        "worker": "28168-23296",
+        "startTime": 1771521310901.2246,
+        "worker": "31364-22764",
         "status": true,
         "failure": null,
         "details": null,

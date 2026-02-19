@@ -1,5 +1,7 @@
 userName: saketbabrekar_LGhsqm
 accessKey: r2MtefPmQxcJhxnznLvn
+buildName: "El Pais Scraper Test"
+projectName: "Web Scraping Assessment"
 platforms:
   - {browserName: chrome, browserVersion: latest, os: Windows, osVersion: 11}
   - {browserName: safari, browserVersion: latest, os: OS X, osVersion: Ventura}
