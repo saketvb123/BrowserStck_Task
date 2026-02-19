@@ -1,0 +1,4 @@
+selenium
+deep-translator
+requests
+browserstack-sdk

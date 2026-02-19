@@ -1,0 +1,32 @@
+[
+    {
+        "duration": 4.0068359375,
+        "name": "sdk:sendFunnelTestCompleted",
+        "startTime": 1771490920392.0254,
+        "worker": "27956-23296",
+        "status": true,
+        "failure": null,
+        "details": null,
+        "entryType": "measure",
+        "platform": 0,
+        "command": null,
+        "testName": null,
+        "hookType": null,
+        "cli": false
+    },
+    {
+        "duration": 7.005126953125,
+        "name": "sdk:exit-handler",
+        "startTime": 1771490920390.0325,
+        "worker": "28168-23296",
+        "status": true,
+        "failure": null,
+        "details": null,
+        "entryType": "measure",
+        "platform": 0,
+        "command": null,
+        "testName": null,
+        "hookType": null,
+        "cli": false
+    }
+]
